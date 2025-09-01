@@ -1,0 +1,4 @@
+0. npm install --save-dev electron electron-builder
+1. npm install
+2. npm start
+3. npm run dist

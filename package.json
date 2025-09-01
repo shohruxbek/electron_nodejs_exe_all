@@ -1,0 +1,29 @@
+{
+  "name": "demo_html",
+  "version": "1.0.0",
+  "author": "Shohrux Aralov",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^30.5.1",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "uz.shohruxbek.demo_html",
+    "productName": "Demo HTML",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.ico"
+    }
+  }
+}
